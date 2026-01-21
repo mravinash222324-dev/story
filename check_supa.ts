@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js'
 
-const supabaseUrl = 'https://epkbrivypzikexahseyb.supabase.co'
-const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVwa2JyaXZ5cHppa2V4YWhzZXliIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjgxOTEzNjMsImV4cCI6MjA4Mzc2NzM2M30.EUPULxrj0FgR84rG8ImZW5SXLU5P6xvCc94IRUncWPU'
+const supabaseUrl = 'https://brxbbxymvvlqpiiukauv.supabase.co'
+const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJyeGJieHltdnZscXBpaXVrYXV2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njg3MzU3MzcsImV4cCI6MjA4NDMxMTczN30.f2q8JchMUZOEMoCMoKUpkC8nxT1wr4scNC8F1akDCn4'
 
 console.log("Testing connection to:", supabaseUrl);
 
